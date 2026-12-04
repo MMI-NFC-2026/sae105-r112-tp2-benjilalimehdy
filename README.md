@@ -1,6 +1,8 @@
-Nom :
-Prénom :
-URL Netlify :
+Nom : Benjilali
+Prénom : Mehdy
+URL Netlify :  tp 2 transcendent-begonia-fdd33f.netlify.app
+tp 3 : 
+
 
 État initial : le bouton 🍔 ne fait rien, et la <nav> s'affiche en permanence sous le bouton (en double). On cherche à mettre en place un menu avec `popover`.
 
@@ -206,3 +208,4 @@ Recherchez sur le site https://developer.mozilla.org/fr/ les pages de documentat
 # Fin
 
 N'oubliez pas de Push et publier sur Netlify (URL (publique) du site à mettre en haut).
+
